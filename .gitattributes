@@ -3,5 +3,6 @@
 pnpm-lock.yaml  -linguist-detectable
 app/feeds.ts    -linguist-detectable
 *.patch         text eol=lf
+*.css           text eol=lf
 *.scss          text eol=lf
 *.vue           text eol=lf
